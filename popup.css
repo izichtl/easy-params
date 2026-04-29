@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 340px;
+  font-family: 'Nunito', sans-serif;
+  background: #f4f6f9;
+  color: #1b2a4a;
+}
+
+.container {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+h1 {
+  font-size: 22px;
+  font-weight: 800;
+  color: #1b2a4a;
+  letter-spacing: 1px;
+}
+
+#status {
+  font-size: 13px;
+  font-weight: 600;
+  color: #5a6a8a;
+}
+
+#params-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.param-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  border: 1px solid #d0d8e4;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.param-name {
+  flex: 1;
+  font-size: 13px;
+  color: #1b2a4a;
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.param-name.path-label {
+  color: #3a5a8a;
+}
+
+.param-value {
+  width: 70px;
+  text-align: center;
+  background: #f4f6f9;
+  border: 1px solid #1b2a4a;
+  border-radius: 8px;
+  color: #1b2a4a;
+  font-family: 'Nunito', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 5px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.param-value:focus {
+  border-color: #3a5a8a;
+}
+
+.param-btn {
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 8px;
+  background: #1b2a4a;
+  color: #f4f6f9;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.param-btn:hover {
+  background: #2c3e6a;
+}
+
+button#btn {
+  margin-top: 8px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  background: #1b2a4a;
+  color: #f4f6f9;
+  font-family: 'Nunito', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+  width: 100%;
+  letter-spacing: 0.5px;
+}
+
+button#btn:hover {
+  background: #2c3e6a;
+}
